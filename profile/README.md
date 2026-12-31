@@ -22,35 +22,27 @@ Allura Memory is a self-hosted local beta. Developers can [set up a source check
 
 ## How the ecosystem works
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Allura-Ecosystem/.github/main/assets/allura-ecosystem-map-v1.png" alt="Allura Ecosystem Map: how memory, teams, and plugins work together around the Allura Memory/Brain core." width="960">
-</p>
+[![Cowork coordinates handoffs, Durham develops brands and RAM builds software. The runtime supplies tools and permissions. Memory access is optional.](https://raw.githubusercontent.com/Allura-Ecosystem/.github/main/assets/allura-workflows.svg)](https://raw.githubusercontent.com/Allura-Ecosystem/.github/main/assets/allura-workflows.svg)
 
-Team RAM helps build software. Team Durham develops brand and design work. Both can use Allura Memory when a project needs to retain sources and share reviewed decisions.
+Choose [Allura Cowork](https://github.com/Allura-Ecosystem/allura-plugins#catalog) to coordinate a handoff, Team RAM for software or Team Durham for brand work. Each can use Allura Memory with an authorized project connection.
 
 ### Team RAM — AI engineering workforce
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Allura-Ecosystem/.github/main/assets/allura-team-ram-v1.png" alt="Team RAM: AI Engineering Workforce. Task intake, Brooks orchestration, specialist functions (architecture, coding, review, testing, governance, routing), verification, merge and delivery, and lessons and memory." width="960">
-</p>
+[![Agree on a test, implement the change with one owner, then review and test it. Report failures and untested areas alongside passing results.](https://raw.githubusercontent.com/Allura-Ecosystem/.github/main/assets/team-ram-workflow.svg)](https://raw.githubusercontent.com/Allura-Ecosystem/.github/main/assets/team-ram-workflow.svg)
 
-Team RAM is the engineering workforce inside Allura: architecture, coding, testing, governance, routing, and self-improving workflows. You define the goal; the team builds it, verifies it, and makes it better.
+[Team RAM](https://github.com/Allura-Ecosystem/allura-team-ram) helps you define what a change should do, build it and see which checks ran. The handoff includes open risks.
 
 ### Team Durham — AI design & brand workforce
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Allura-Ecosystem/.github/main/assets/allura-team-durham-v1.png" alt="Team Durham: AI Design and Brand Workforce. Discovery, strategy, messaging, UX, UI, accessibility, visual QA, and analytics loop." width="960">
-</p>
+[![Agree on the audience and positioning, create copy and visuals, then review the kit independently. Creators fix issues before a person authorizes sharing.](https://raw.githubusercontent.com/Allura-Ecosystem/.github/main/assets/team-durham-workflow.svg)](https://raw.githubusercontent.com/Allura-Ecosystem/.github/main/assets/team-durham-workflow.svg)
 
-Team Durham is the design, brand, and experience workforce inside the Allura ecosystem: strategy, UX, content, visual design, accessibility, and presentation quality — turning ideas into experiences that are clear, beautiful, inclusive, and on-brand.
+[Team Durham](https://github.com/Allura-Ecosystem/team-durham) turns an approved brief into copy, visual direction and a brand kit. An independent reviewer identifies problems and the creators make corrections.
 
 ### One task across the Allura workforce
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Allura-Ecosystem/.github/main/assets/allura-one-task-workforce-v1.png" alt="One task across the Allura workforce: a user request enters, Allura Memory/Brain understands and recalls, Team RAM builds the logic, Team Durham shapes the UX and message, plugins supply tools, Curator and Governance verifies, the final product is delivered, and feedback returns to memory." width="960">
-</p>
+[![Example of a 14-day return window changing to 30 days. Durham updates the notice, RAM tests the new deadline and a person reviews both before release.](https://raw.githubusercontent.com/Allura-Ecosystem/.github/main/assets/returns-page-example.svg)](https://raw.githubusercontent.com/Allura-Ecosystem/.github/main/assets/returns-page-example.svg)
 
-In this example, Team RAM builds the software and Team Durham shapes its interface and message. Each team can also work independently. A project can connect Allura Memory when it needs shared decisions.
+Suppose your team approves a 30-day return window. Durham makes the new deadline clear to shoppers. RAM checks that the page accepts a return on day 30 and rejects one on day 31. A person reviews the wording and behavior before release.
 
 ---
 
